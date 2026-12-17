@@ -1,0 +1,193 @@
+[
+ {
+  "text": "ADEM) là một rối loạn tổn thương mất myelin tự miễn rải rác ở Hệ Thần kinh Trung ương (CNS), khởi phát cấp tính hoặc bán cấp, ưu thế ở trẻ em. Bệnh thường xảy ra sau một đợt nhiễm trùng siêu vi/vi khuẩn hoặc tiêm chủng vắc-xin.",
+  "source": "adem",
+  "page": 1,
+  "color": [
+   1.0,
+   0.82,
+   0.0
+  ]
+ },
+ {
+  "text": "Hai đặc tính cốt lõi của ADEM: Tính chất đơn pha (Monophasic course)",
+  "source": "adem",
+  "page": 1,
+  "color": [
+   1.0,
+   0.82,
+   0.0
+  ]
+ },
+ {
+  "text": "BẮT BUỘC có Bệnh lý Brain/Não (Encephalopathy): Thay đổi ý thức (lơ mơ, ngủ gật, stupor, hôn mê) hoặc thay đổi hành vi đột ngột mà không thể giải thích được do sốt, bệnh lý toàn thân hay trạng thái sau co giật.",
+  "source": "adem",
+  "page": 1,
+  "color": [
+   1.0,
+   0.82,
+   0.0
+  ]
+ },
+ {
+  "text": "Chẩn đoán xác định ADEM (Tiêu chuẩn IPMSSG 2012)",
+  "source": "adem",
+  "page": 2,
+  "color": [
+   1.0,
+   0.82,
+   0.0
+  ]
+ },
+ {
+  "text": "Biến cố CNS đa ổ",
+  "source": "adem",
+  "page": 2,
+  "color": [
+   1.0,
+   0.82,
+   0.0
+  ]
+ },
+ {
+  "text": "Encephalopathy (Bắt buộc)",
+  "source": "adem",
+  "page": 2,
+  "color": [
+   1.0,
+   0.82,
+   0.0
+  ]
+ },
+ {
+  "text": "MRI não bất thường",
+  "source": "adem",
+  "page": 2,
+  "color": [
+   1.0,
+   0.82,
+   0.0
+  ]
+ },
+ {
+  "text": "Ghi nhận tổn thương tăng tín hiệu T2/FLAIR mảng lớn (> 1–2 cm) trong 3 tháng đầu cấp tính.",
+  "source": "adem",
+  "page": 2,
+  "color": [
+   1.0,
+   0.82,
+   0.0
+  ]
+ },
+ {
+  "text": "Không xuất hiện triệu chứng lâm sàng hay tổn thương MRI mới phát sinh từ mốc 3 tháng trở đi.",
+  "source": "adem",
+  "page": 2,
+  "color": [
+   1.0,
+   0.82,
+   0.0
+  ]
+ },
+ {
+  "text": "Đã đánh giá kỹ và loại trừ viêm não nhiễm trùng, u não, MS và các bệnh chuyển hóa/gen.",
+  "source": "adem",
+  "page": 2,
+  "color": [
+   1.0,
+   0.82,
+   0.0
+  ]
+ },
+ {
+  "text": "Monophasic ADEM Diễn tiến trong 1 đợt duy nhất. Các triệu chứng có Chiếm > 80–90% trường hợp. Tiên lượng (Đơn pha) thể dao động trong 3 tháng đầu nhưng KHÔNG có phục hồi hoàn toàn rất cao đợt tái phát nào từ mốc 3 tháng trở đi.",
+  "source": "adem",
+  "page": 2,
+  "color": [
+   1.0,
+   0.82,
+   0.0
+  ]
+ },
+ {
+  "text": "Multiphasic ADEM Xuất hiện đợt ADEM thứ hai (cũng BẮT BUỘC có (MDEM - Đa pha) Encephalopathy và tổn thương MRI mới) từ mốc ≥ 3 tháng sau đợt đầu và ≥ 4 tuần sau khi ngưng Steroids",
+  "source": "adem",
+  "page": 2,
+  "color": [
+   1.0,
+   0.82,
+   0.0
+  ]
+ },
+ {
+  "text": "Chuyển thành Xuất hiện đợt tái phát mới từ mốc ≥ 3 tháng Pediatric MS KHÔNG kèm Encephalopathy, kết hợp với tổn thương MRI mới đáp ứng tiêu chuẩn DIS.",
+  "source": "adem",
+  "page": 2,
+  "color": [
+   1.0,
+   0.82,
+   0.0
+  ]
+ },
+ {
+  "text": "Bệnh liên quan Lâm sàng khởi phát ADEM kết hợp xét nghiệm MOGAD huyết thanh MOG-IgG dương tính (Cell-based assay). Nhân xám sâu (Đồi thị & Hạch nền)",
+  "source": "adem",
+  "page": 2,
+  "page_end": 3,
+  "color": [
+   1.0,
+   0.82,
+   0.0
+  ]
+ },
+ {
+  "text": "Encephalopathy (thay đổi ý thức, hôn mê, lơ mơ), thay đổi hành vi, rối loạn vận động không tự chủ.",
+  "source": "adem",
+  "page": 3,
+  "color": [
+   1.0,
+   0.82,
+   0.0
+  ]
+ },
+ {
+  "text": "Methylprednisolone (Pulse Steroids)",
+  "source": "adem",
+  "page": 3,
+  "color": [
+   1.0,
+   0.82,
+   0.0
+  ]
+ },
+ {
+  "text": "0–30 mg/kg/ngày (tối đa 1000 mg/ngày) IV trong 3–5 ngày. Sau đó oral Prednisone taper 4–6 tuần",
+  "source": "adem",
+  "page": 3,
+  "color": [
+   1.0,
+   0.82,
+   0.0
+  ]
+ },
+ {
+  "text": "Giảm liều dưới 3 tuần làm tăng đáng kể nguy cơ tái phát bệnh",
+  "source": "adem",
+  "page": 3,
+  "color": [
+   1.0,
+   0.82,
+   0.0
+  ]
+ },
+ {
+  "text": "iên lượng chung: Tích cực, 57–89% trẻ em hồi phục hoàn toàn sau điều trị Steroids liều cao.",
+  "source": "adem",
+  "page": 4,
+  "color": [
+   1.0,
+   0.82,
+   0.0
+  ]
+ }
+]
